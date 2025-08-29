@@ -1,0 +1,34 @@
+
+# Send Draft Flow by Name
+
+## Structure
+
+`SendDraftFlowByName`
+
+## Fields
+
+| Name | Type | Tags | Description | Getter | Setter |
+|  --- | --- | --- | --- | --- | --- |
+| `MessagingProduct` | `String` | Required | - | String getMessagingProduct() | setMessagingProduct(String messagingProduct) |
+| `Contacts` | [`List<Contact>`](../../doc/models/contact.md) | Required | - | List<Contact> getContacts() | setContacts(List<Contact> contacts) |
+| `Messages` | [`List<Message>`](../../doc/models/message.md) | Required | - | List<Message> getMessages() | setMessages(List<Message> messages) |
+
+## Example (as JSON)
+
+```json
+{
+  "messaging_product": "whatsapp",
+  "contacts": [
+    {
+      "input": "18055555555",
+      "wa_id": "18055555555"
+    }
+  ],
+  "messages": [
+    {
+      "id": "wamid.HBgL..."
+    }
+  ]
+}
+```
+

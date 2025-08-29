@@ -1,0 +1,23 @@
+
+# Amount
+
+## Structure
+
+`Amount`
+
+## Fields
+
+| Name | Type | Tags | Description | Getter | Setter |
+|  --- | --- | --- | --- | --- | --- |
+| `Value` | `int` | Required | - | int getValue() | setValue(int value) |
+| `Offset` | `int` | Required | - | int getOffset() | setOffset(int offset) |
+
+## Example (as JSON)
+
+```json
+{
+  "value": 10000,
+  "offset": 100
+}
+```
+
